@@ -1,3 +1,7 @@
+**11/30**
+- アクセンチュアが開発した「訂正可能なブロックチェーン」の意義(액센츄어가 개발 한 "정정 가능한 블록 체인 '의 의의) : http://japan.zdnet.com/article/35092920/
+
+- - -
 **11/9**
 
 - Myanmar to Establish Blockchain-based Stock Exchange : http://asia.nikkei.com/Markets/Equities/Daiwa-to-adopt-blockchain-for-Myanmar-stock-trading
