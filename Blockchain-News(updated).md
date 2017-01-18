@@ -1,5 +1,7 @@
 **1/18**
 - What next for the ASX and Blockchain in 2017? : http://theconversation.com/what-next-for-the-asx-and-blockchain-in-2017-71472
+- Blockchain – not fit for financial markets
+: http://theconversation.com/blockchain-not-fit-for-financial-markets-70562
 
 **(2017)1/6**
 - (biz) Blockchain Promises Cost Cuts, But What About Revenue? : 
