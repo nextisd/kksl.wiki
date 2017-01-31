@@ -1,5 +1,5 @@
 **(뉴스 아님)**
- - rocksdb가 leveldb로 변경된 이유 : https://jira.hyperledger.org/browse/FAB-788
+ - rocksdb가 goleveldb로 변경된 이유 : https://jira.hyperledger.org/browse/FAB-788
 
 **1/18**
 - What next for the ASX and Blockchain in 2017? : http://theconversation.com/what-next-for-the-asx-and-blockchain-in-2017-71472
