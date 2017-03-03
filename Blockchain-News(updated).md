@@ -1,3 +1,8 @@
+**3/3**
+- Etherium Enterprise Alliance 설립 ( public에 초점 )
+- 
+- Bank blockchain choices may come down to IBM vs. Microsoft : https://www.americanbanker.com/news/bank-blockchain-choices-may-come-down-to-ibm-vs-microsoft
+
 **(뉴스 아님)**
  - rocksdb가 goleveldb로 변경된 이유 : https://jira.hyperledger.org/browse/FAB-788
 
